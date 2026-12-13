@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "qa-iban"
+version = "0.1.0"
+description = "Offline Qatar IBAN format and checksum checks, with redacted CSV reports"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+
+[project.scripts]
+qa-iban = "qa_iban.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
